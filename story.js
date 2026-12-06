@@ -81,7 +81,7 @@ window.STORY_CONFIG = {
       label: "Right Here",
       title: "Choosing You, Every Time",
       dateTag: "Today & always",
-      image: "chap.jpg",
+      image: "chap.JPG",
       imageAlt: "Us smiling together",
       imageCaption: "Always on your side, always yours.",
       accent: {
